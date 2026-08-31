@@ -3,3 +3,8 @@ node_modules/
 dist/
 web-build/
 *.log
+
+# configuracion local del editor / agentes
+.claude/
+AGENTS.md
+CLAUDE.md
