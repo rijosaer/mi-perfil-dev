@@ -9,8 +9,7 @@ import {
   StatusBar,
 } from 'react-native';
 
-// TODO: reemplaza con tus propias habilidades favoritas
-const SKILLS: string[] = ['TypeScript', 'React Native', 'Node.js'];
+const SKILLS: readonly string[] = ['TypeScript', 'React Native', 'Expo'];
 
 export default function App() {
   const [likes, setLikes] = useState<number>(0);
@@ -22,19 +21,19 @@ export default function App() {
         <View style={styles.card}>
           <View style={styles.avatarWrapper}>
             <Image
-              // TODO: reemplaza por tu foto (URL o require('./assets/foto.png'))
-              source={{ uri: 'https://avatars.githubusercontent.com/u/9919?v=4' }}
+              source={require('./assets/avatar.png')}
               style={styles.avatar}
             />
             <View style={styles.statusDot} />
           </View>
 
-          <Text style={styles.name}>Tu Nombre Completo</Text>
-          <Text style={styles.role}>Estudiante de Ingeniería · Dev en formación</Text>
+          <Text style={styles.name}>Ricardo Luis Boyacá Pérez</Text>
+          <Text style={styles.role}>Ingeniería en Sistemas</Text>
 
           <Text style={styles.bio}>
-            Breve biografía: cuéntanos quién eres, qué te apasiona construir
-            y hacia dónde va tu camino como desarrollador.
+            Construyo aplicaciones para resolver cosas de mi día a día. No me
+            considero experto en programación: aprendo cuando algo que necesito
+            todavía no existe y me toca hacerlo.
           </Text>
 
           <View style={styles.divider} />
