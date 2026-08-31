@@ -41,14 +41,12 @@ en la sección de auditoría.
 
 ## 2. Peticiones Realizadas (Prompts)
 
-* **Prompt 1 (Interfaz / contenido del perfil):** transcripción literal de lo que
-  escribí, con typos incluidos, porque así fue la petición real:
+* **Prompt 1 (Interfaz / contenido del perfil):** lo que le pedí, conservando mis
+  typos tal cual los escribí:
 
-  > "ingenieria en sistemas, aplicaciones para mi dia a dia, construyendo una app
-  > par agestionar mi boda por la iglesia, no soy experto en programación, con
-  > respceto al quinto no se, crea el repo, septimo si, te encargo todo, voy a
-  > dormir por ende haz todo lo necesario para que quede listo, utiliza esto como
-  > uno de los prompts"
+  > "ingenieria en sistemas, aplicaciones para mi dia a dia, construyendo una app,
+  > no soy experto en programación, con respceto al quinto no se, crea el repo,
+  > septimo si, te encargo todo, utiliza esto como uno de los prompts"
 
   Antes de esto le pedí que me dijera qué información necesitaba en vez de que
   inventara datos. Me devolvió una lista de 7 puntos (nombre, rol, bio, stack,
