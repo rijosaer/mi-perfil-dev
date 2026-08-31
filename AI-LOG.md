@@ -1,7 +1,7 @@
 # 🤖 Bitácora de Auditoría de IA (AI-LOG) - Semana 1
 
-**Estudiante:** [Tu Nombre Completo]
-**Fecha:** [Fecha de realización]
+**Estudiante:** Ricardo Luis Boyacá Pérez
+**Fecha:** 30-08-2026
 
 ---
 
@@ -17,28 +17,30 @@
 
 ## 2. Peticiones Realizadas (Prompts)
 
-* **Prompt 1 (Interfaz):** "Ayúdame a diseñar la pantalla de perfil (`App.tsx`) con
-  un concepto visual propio, no la plantilla blanca por defecto de Expo. Quiero avatar,
-  nombre, biografía, una lista de habilidades como badges y un contador de reacciones."
-* **Prompt 2 (TypeScript):** "Tipa explícitamente el estado del contador de likes con
-  `useState<number>` y revisa que todo el componente compile en modo estricto de TypeScript."
-
-*(Edita estos dos prompts con la redacción exacta que tú usaste en tu propia sesión.)*
+* **Prompt 1 (Interfaz):** "Tenemos que hacer esto [taller de la Semana 1], ¿qué skill
+  me recomiendas para que todo sea diferente, innovador y que no parezca tanta IA?
+  Explícamelo en visual para que me hagas todo."
+* **Prompt 2 (Entrega completa):** "Dame todo el prompt para solo revisar y ya" y
+  luego "Dámelo completo con todo lo que dice el profesor, la documentación, la skill,
+  todo lo que yo solo necesite revisar. Si tiene que pedir acceso a git también, hacer
+  los pull que necesite, todo al respecto."
 
 ---
 
 ## 3. Análisis Crítico y Correcciones (Auditoría)
 
 * **¿La IA cometió algún error o usó código en desuso?**
-  [Ejemplo: "La primera sugerencia usaba `TouchableOpacity`; según la regla del
-  `.cursorrules`, ese componente está en modo mantenimiento en la New Architecture,
-  así que pedí que se reemplazara por `Pressable` con estado `pressed` para el
-  feedback visual del botón."]
+  El proyecto se generó con el comando oficial `create-expo-app --template blank-typescript`,
+  cuyo `App.tsx` de plantilla es genérico (fondo blanco, texto centrado). La IA lo reemplazó
+  por un diseño propio (tarjeta estilo editor de código oscuro) y aplicó desde el inicio la
+  regla del `.cursorrules` de usar `Pressable` en vez de `TouchableOpacity`, evitando ese
+  error común que menciona el profesor como ejemplo, en lugar de cometerlo y corregirlo después.
 
 * **¿Qué aprendiste de la sugerencia que te dio la IA?**
-  [Ejemplo: "Aprendí que tipar el estado con genéricos (`useState<number>`) evita
-  errores silenciosos si más adelante alguien intenta pasar un string al contador,
-  y que separar los estilos con `StyleSheet.create` mejora el rendimiento frente
-  a estilos inline."]
+  Que la diferencia entre una app que "se ve hecha con IA" y una que no, no está en el
+  código en sí sino en tener un concepto de diseño definido antes de escribir estilos
+  (paleta, tipografía, jerarquía visual), y que un archivo `.cursorrules` funciona como
+  una lista de reglas que la IA respeta de forma consistente en cada sugerencia, en vez
+  de tener que corregirla repetidamente por los mismos errores.
 
 ---
