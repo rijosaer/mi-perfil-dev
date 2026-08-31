@@ -17,9 +17,10 @@ archivo `perfil.tsx`, paleta oscura tipo GitHub Dark (`#0D1117` / `#161B22`) y a
 verde terminal (`#7CE38B`). Las habilidades se muestran como si fueran un array
 declarado (`const stack = [ ... ];`) y el proyecto en curso como un comentario de código.
 
-El avatar es un **degradado generado para este proyecto** (`assets/avatar.png`, verde a
-azul con trama diagonal) con las iniciales encima. Para poner una foto real: reemplaza
-ese archivo y borra el `<Text style={styles.initials}>` de [`App.tsx`](App.tsx).
+El avatar (`assets/avatar.png`) es una **ilustración generada para este proyecto**: una
+silueta sobre el mismo degradado verde-azul de la paleta, con una luz de borde en verde
+terminal para que combine con el resto de la tarjeta. Para usar una foto real basta con
+reemplazar ese archivo; no hay que tocar el código.
 
 ## Qué incluye (requisitos del taller)
 

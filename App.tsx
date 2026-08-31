@@ -16,7 +16,6 @@ import {
  */
 
 const NOMBRE = 'Ricardo Luis Boyacá Pérez';
-const INICIALES = 'RB';
 const ROL = 'Ingeniería en Sistemas';
 
 const BIO =
@@ -53,14 +52,13 @@ export default function App() {
 
           <View style={styles.body}>
             <View style={styles.avatarWrapper}>
+              {/* Avatar ilustrado del proyecto. Para usar una foto real,
+                  reemplaza assets/avatar.png por la tuya. */}
               <Image
                 source={require('./assets/avatar.png')}
                 style={styles.avatar}
                 accessibilityLabel={`Avatar de ${NOMBRE}`}
               />
-              {/* Iniciales sobre el degradado. Al poner una foto real,
-                  borra este <Text> y cambia el source del <Image>. */}
-              <Text style={styles.initials}>{INICIALES}</Text>
               <View style={styles.statusDot} />
             </View>
 
@@ -165,13 +163,6 @@ const styles = StyleSheet.create({
     borderRadius: 52,
     borderWidth: 2,
     borderColor: ACCENT,
-  },
-  initials: {
-    position: 'absolute',
-    color: '#F0F6FC',
-    fontSize: 34,
-    fontWeight: '700',
-    letterSpacing: 2,
   },
   statusDot: {
     position: 'absolute',
